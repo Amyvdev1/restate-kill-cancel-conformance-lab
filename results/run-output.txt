@@ -1,0 +1,101 @@
+{
+  "kill_cancel_conformance": {
+    "A_one_way_running": {
+      "kill_as_reported": [
+        1,
+        [
+          {
+            "id": "c",
+            "edge": "send",
+            "expected": "unaffected",
+            "observed": "killed"
+          }
+        ]
+      ],
+      "kill_documented": [
+        0,
+        []
+      ],
+      "cancel": [
+        0,
+        []
+      ]
+    },
+    "C_delayed_not_due": {
+      "kill_as_reported": [
+        1,
+        [
+          {
+            "id": "c",
+            "edge": "delayed_send",
+            "expected": "unaffected",
+            "observed": "killed"
+          }
+        ]
+      ],
+      "kill_documented": [
+        0,
+        []
+      ],
+      "cancel": [
+        0,
+        []
+      ]
+    },
+    "D_request_response": {
+      "kill_as_reported": [
+        0,
+        []
+      ],
+      "kill_documented": [
+        0,
+        []
+      ],
+      "cancel": [
+        0,
+        []
+      ]
+    },
+    "E_mixed_tree": {
+      "kill_as_reported": [
+        2,
+        [
+          {
+            "id": "g1",
+            "edge": "send",
+            "expected": "unaffected",
+            "observed": "killed"
+          },
+          {
+            "id": "c2",
+            "edge": "send",
+            "expected": "unaffected",
+            "observed": "killed"
+          }
+        ]
+      ],
+      "kill_documented": [
+        0,
+        []
+      ],
+      "cancel": [
+        0,
+        []
+      ]
+    }
+  },
+  "unknown_frame": {
+    "reported": {
+      "completed": 20,
+      "restarts": 5,
+      "leaderless_s": 84.2,
+      "stuck_on": 20
+    },
+    "guarded": {
+      "completed": 41,
+      "restarts": 0,
+      "leaderless_s": 0.0,
+      "stuck_on": null
+    }
+  }
+}
